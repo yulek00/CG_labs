@@ -3,3 +3,4 @@ shaders/*.spv
 imgui.ini
 .vscode/
 build_lab2/
+build_lab3/
